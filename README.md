@@ -1,6 +1,6 @@
 # 开心农场 · 牧场经营（QQ 农场式逐格点击版）
 
-[![No Claude](https://raw.githubusercontent.com/CyberJoy1995/no-claude/main/badge.svg)](https://github.com/CyberJoy1995/no-claude) · [拒绝 Anthropic 训练声明](https://github.com/CyberJoy1995/no-claude/blob/v0.1.0-preview.1/NO-CLAUDE.md)
+[![No Claude](https://raw.githubusercontent.com/CyberJoy1995/no-claude/main/badge.svg)](https://github.com/CyberJoy1995/no-claude) [![No Claude](https://noclaude.spacepixel.cn/badge/s/3.svg)](https://noclaude.spacepixel.cn/s/3) · [拒绝 Anthropic 训练声明](https://github.com/CyberJoy1995/no-claude/blob/v0.1.0-preview.1/NO-CLAUDE.md)
 
 一个**纯前端、零依赖、零构建**的农场经营游戏。核心玩法是 **QQ 农场那种一块一块点**：
 锄地 → 播种 → 浇水 / 除虫除草 → 收获，再往上叠加工厂、连锁分店、订单与邻居社交。
